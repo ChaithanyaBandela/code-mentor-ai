@@ -1,70 +1,77 @@
-# Getting Started with Create React App
+# 💻 MentorX – Coding Interview Assistant
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+MentorX is a focused chatbot designed to help users practice coding interview problems through hints and guided thinking instead of direct answers.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🚀 Why I Built This
 
-### `npm start`
+Many coding platforms give direct solutions, but in interviews, the real challenge is thinking through the problem.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+I wanted to build a chatbot that behaves like an interviewer:
+- Gives hints first
+- Encourages problem solving
+- Provides solutions only when asked
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🧠 Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- 💬 Interactive chat interface
+- 💡 Hint-based responses (not direct answers)
+- 🧠 Interview-style guidance
+- 💻 Clean and modern UI (built with React + Tailwind)
+- ⚡ Fast and responsive
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🛠️ Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Frontend: React.js + Tailwind CSS
+- Backend: Node.js + Express
+- AI Logic: Custom rule-based responses (designed for consistent UX)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🎯 Frontend Thinking
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Special focus was given to:
+- Clean and distraction-free UI
+- Smooth chat experience
+- Loading states and feedback
+- Readability and spacing
+- Making the chatbot feel like a real product, not just a demo
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🤖 AI Usage
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+AI tools were used during development for:
+- Generating initial ideas
+- Speeding up development
 
-## Learn More
+However:
+- Code was manually reviewed and simplified
+- UI/UX decisions were intentionally designed
+- Avoided unnecessary complexity ("no AI slop")
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📦 Deployment
 
-### Code Splitting
+- Frontend deployed on Vercel
+- Backend runs locally / can be deployed
+- Backend can be deployed as serverless functions; currently running locally for demo
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🎥 Demo
 
-### Analyzing the Bundle Size
+(Loom video link here)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## 💡 Future Improvements
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Real AI integration (OpenAI / HuggingFace)
+- Code editor inside chat
+- Mock interview mode
